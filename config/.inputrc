@@ -1,0 +1,2 @@
+"\e[1;3A": history-search-backward
+"\e[1;3B": history-search-forward
